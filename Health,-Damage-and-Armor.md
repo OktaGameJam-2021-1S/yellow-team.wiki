@@ -4,19 +4,19 @@
 | Name | Health          |
 | ------- | ------------------ |
 | Human    | 100 |
-| Zombie Normal | {20, 30}  |
-| Zombie Tank | 400 This one is a bit* slowly |
-| Zombie Poisonous | 50 |
-| Zombie Bigmouth | 100 |
+| Enemy Normal | {20, 30}  |
+| Enemy Tank | 400 This one is a bit* slowly |
+| Enemy Poisonous | 50 |
+| Enemy Bigmouth | 100 |
 
 #### Damage
 | Name | Damage |
 | ------- | ------------------ |
 | Human    | Weapon Based |
-| Zombie Normal | {15, 20} |
-| Zombie Tank | {25, 40} |
-| Zombie Poisonous | {5, 10} Applies poison on every attack and explode on death applying poison on radius |
-| Zombie Bigmouth | {15, 20} Can hook enemies and chew them |
+| Enemy Normal | {15, 20} |
+| Enemy Tank | {25, 40} |
+| Enemy Poisonous | {5, 10} Applies poison on every attack and explode on death applying poison on radius |
+| Enemy Bigmouth | {15, 20} Can hook enemies and chew them |
 
 #### Weapons (Only humans)
 | Name | Damage |
