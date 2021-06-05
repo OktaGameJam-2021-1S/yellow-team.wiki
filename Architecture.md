@@ -1,9 +1,8 @@
 # Input
 - Movement (cima, baixo, direita, esquerda)
-- Direçao
+- Direction Inputs
 - Action
 - SwapSkill
-
 
 # CharacterState (enum) (BaseChar.cs)
     - None
@@ -20,7 +19,7 @@
 - Skills[] skills;
 - CharacterState State;
 
-# Hero: BaseChar, IControllerChar
+# Hero: BaseChar, IControllerChar (Hero.cs)
 - 
 
 # Enemy: BaseChar, IControllerChar
@@ -28,7 +27,7 @@
 - bool AiEnabled;
 - HandleInput()
 
-# Player: Mono
+# Player: Mono (Player.cs)
 - IControllerChar: MyChar
 - JoyEnum JoysticketIndex;
 - InputHandler()
