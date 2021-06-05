@@ -17,6 +17,7 @@
 | Enemy Tank | {25, 40} |
 | Enemy Poisonous | {5, 10} Applies poison on every attack and explode on death applying poison on radius |
 | Enemy Bigmouth | {15, 20} Can hook enemies and chew them |
+| Enemy Spitter | {10, 15} Ranged Attack |
 
 #### Weapons (Only humans)
 | Name | Damage |
