@@ -24,7 +24,7 @@
 | Pistol | 10 |
 | Shotgun | 5x{5, 8} |
 | Riffle | 5 |
-| Grenade | {35, 50} |
+| Grenade | {20, 30} |
 
 #### Armor
 ###### ??????
