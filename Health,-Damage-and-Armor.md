@@ -18,5 +18,13 @@
 | Zombie Champion Poisonous | {5, 10} Applies poison on every attack and explode on death applying poison on radius |
 | Zombie Champion Bigmouth | {15, 20} Can hook enemies and chew them |
 
+#### Weapons (Only humans)
+| Name | Damage |
+| ------- | ------------------ |
+| Pistol | 10 |
+| Shotgun | 5x{5, 8} |
+| Riffle | 5 |
+| Grenade | {35, 50} |
+
 #### Armor
 ###### ??????
