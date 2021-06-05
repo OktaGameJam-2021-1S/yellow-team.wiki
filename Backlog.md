@@ -2,6 +2,7 @@
 - IControllerChar
 - Hero
 - Enemy AI
+- Buff and Debuff
 - Hero Camera
 - WaveController
 - SpawnSystem
