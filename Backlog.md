@@ -6,3 +6,4 @@
 - WaveController
 - SpawnSystem
 - LevelCreation (Procedural)
+- Life bar
