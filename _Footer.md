@@ -1,0 +1,1 @@
+All resources used here dedicate their rights to their creators. 😄
