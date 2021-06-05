@@ -3,6 +3,8 @@
 - Hero
 - Enemy AI
 - Buff and Debuff
+- Breakable Items
+  - It drop an item
 - Hero Camera
 - WaveController
 - SpawnSystem
