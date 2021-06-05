@@ -27,4 +27,9 @@
 | Grenade | {20, 30} | Applied fire damage for sometime
 
 #### Armor
-###### ??????
+| Name | Armor |
+| ------- | ------------------ |
+| Bulletproof Shirt | 25 |
+| Trash Cover | 35 |
+| Knee-Pad | 15 |
+| Wut Helmet | 25 |
