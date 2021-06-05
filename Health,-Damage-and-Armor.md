@@ -27,7 +27,7 @@
 | Grenade | {20, 30} | Applied fire damage for sometime
 
 #### Armor
-###### All amors will stack
+###### All armors will stack
 | Name | Armor |
 | ------- | ------------------ |
 | Bulletproof Shirt | 25 |
